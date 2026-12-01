@@ -1,6 +1,6 @@
 cask "powermate" do
-  version "1.8"
-  sha256 "07fa620e6de435fdc771d8a48688e8979dd201ad1c030a05952aefbf8a20feed"
+  version "1.9"
+  sha256 "86b1f119a925679f5416707adcbe3284137a32ba91bed5464fc9053a5f4e42b7"
 
   url "https://github.com/perimtr/powermate/releases/download/v#{version}/PowerMate-#{version}.dmg",
       verified: "github.com/perimtr/powermate/"
